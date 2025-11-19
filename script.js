@@ -25,10 +25,10 @@ let resultadoRes = resta(numero1,numero2);
 console.log("La resta es:", resultadoRes.toFixed(2));
 
 let resultadoMul = multiplicar(numero1,numero2);
-console.log("La multiplicación es:", resultadoRes.toFixed(2));
+console.log("La multiplicación es:", resultadoMul.toFixed(2));
 
 let resultadoDiv = dividir(numero1,numero2);
-console.log("La división es:", resultadoRes.toFixed(2));
+console.log("La división es:", resultadoDiv.toFixed(2));
 
 
 
